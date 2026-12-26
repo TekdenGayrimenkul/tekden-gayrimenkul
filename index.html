@@ -26,6 +26,12 @@ h2{font-size:clamp(28px,4vw,40px);margin:9px 0 14px}.intro{color:#bcb8b0;max-wid
 .empty{margin-top:28px;border:1px dashed #6d5831;padding:35px;text-align:center;color:#c5bdaE}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about-panel{height:320px;background:linear-gradient(135deg,#292115,#111);border:1px solid #66502a;display:grid;place-items:center;color:var(--gold2);font-size:26px;letter-spacing:4px;font-weight:bold}
 .contact{background:#14120e}.contact-row{display:flex;justify-content:space-between;align-items:center;gap:30px}
+.contact-details{margin-top:18px;color:#c9c4ba}
+.contact-details p{margin:8px 0}
+.contact-details strong{color:#e6ca8a}
+.contact-details a{color:#f6f3ec;text-decoration:underline;text-underline-offset:3px}
+.contact-actions{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+
 footer{padding:25px 0;color:#858078;font-size:12px;border-top:1px solid #302719}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media(max-width:760px){.links{display:none}.hero{min-height:540px;background-position:60% center}.cards{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}.about-panel{height:220px}.contact-row{align-items:flex-start;flex-direction:column}section{padding:60px 0}}
 </style>
@@ -62,9 +68,30 @@ footer{padding:25px 0;color:#858078;font-size:12px;border-top:1px solid #302719}
 <div class="about-panel">TEKDEN</div>
 </div></section>
 <section class="contact" id="iletisim"><div class="wrap contact-row">
-<div><div class="section-tag">İLETİŞİM</div><h2>Bir sonraki adımınızı birlikte atalım.</h2><p class="intro">Gayrimenkul talepleriniz ve bilgi almak için bizimle iletişime geçin.</p></div>
-<a class="btn" href="mailto:info@tekdengayrimenkul.com?subject=Gayrimenkul%20Bilgi%20Talebi">E-POSTA GÖNDER&nbsp; ↗</a>
+<div><div class="section-tag">İLETİŞİM</div><h2>Bir sonraki adımınızı birlikte atalım.</h2><p class="intro">Gayrimenkul talepleriniz ve bilgi almak için bizimle iletişime geçin.</p>
+<div class="contact-details">
+<p><strong>Telefon:</strong> <a href="tel:+905019560738">+90 501 956 07 38</a></p>
+<p><strong>E-posta:</strong> <a href="mailto:tekdengayrimenkul@gmail.com">tekdengayrimenkul@gmail.com</a></p>
+<p><strong>WhatsApp:</strong> <a href="https://wa.me/905019560738" target="_blank" rel="noopener noreferrer">WhatsApp üzerinden yazın</a></p>
+</div></div>
+<div class="contact-actions">
+<a class="btn" href="tel:+905019560738">HEMEN ARA&nbsp; ↗</a>
+<a class="btn" href="mailto:tekdengayrimenkul@gmail.com?subject=Gayrimenkul%20Bilgi%20Talebi">E-POSTA GÖNDER&nbsp; ↗</a>
+<a class="btn" href="https://wa.me/905019560738" target="_blank" rel="noopener noreferrer">WHATSAPP&nbsp; ↗</a>
+</div>
 </div></section>
 </main>
 <footer><div class="wrap foot"><span>© 2026 TEKDEN GAYRİMENKUL. Tüm hakları saklıdır.</span><span>Siyah & Altın — Güvenilir Gayrimenkul Danışmanlığı</span></div></footer>
+
+<a class="whatsapp-float" href="https://wa.me/905019560738?text=Merhaba%20TEKDEN%20GAYR%C4%B0MENKUL%2C%20gayrimenkul%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
+   target="_blank" rel="noopener" aria-label="WhatsApp ile iletişime geç">
+  <span class="wa-icon">✆</span><span>WhatsApp</span>
+</a>
+<style>
+.whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:99;display:flex;align-items:center;gap:9px;background:#1fbd5a;color:#fff;padding:13px 18px;border-radius:999px;font-weight:700;font-size:14px;box-shadow:0 8px 28px #0008;border:1px solid #ffffff30;transition:transform .2s,box-shadow .2s}
+.whatsapp-float:hover{transform:translateY(-3px);box-shadow:0 12px 32px #0009}
+.wa-icon{font-size:20px;line-height:1}
+@media(max-width:600px){.whatsapp-float{right:14px;bottom:14px;padding:12px 15px}}
+</style>
+
 </body></html>
